@@ -1,0 +1,17 @@
+{
+  "base_url": "http://127.0.0.1:8080",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+  "weights_sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+  "format": "GGUF Q4_K_M",
+  "server": "llama.cpp b12919",
+  "flags": "--jinja -ngl 0 -c 16384 -np 1 -t 6 -tb 7 --poll 0 --poll-batch 0 --cache-ram 0 --no-repack --load-mode mmap -ub 128 --no-warmup --no-kv-unified --cache-prompt",
+  "context": 16384,
+  "max_output": 1024,
+  "max_calls": 15,
+  "max_tools": 15,
+  "temperature": 0,
+  "seed": 42,
+  "benchmark": "v1.2.2",
+  "suite": "workspace"
+}

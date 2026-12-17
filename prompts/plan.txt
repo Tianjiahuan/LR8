@@ -1,0 +1,1 @@
+Create a fixed tool plan for the request. Return one compact JSON object with steps. Use the fewest steps needed, with tool names copied exactly and each purpose at most five words. For a simple lookup, use one step. Do not include a final-answer step. Later steps can use observed IDs; no steps can be added after the plan.

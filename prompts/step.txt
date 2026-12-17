@@ -1,0 +1,1 @@
+For the current step make exactly one call to the specified tool. Use the user request and the recorded observations to fill arguments. Use actual identifiers found in results. The plan order is fixed.

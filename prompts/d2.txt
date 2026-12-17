@@ -1,0 +1,1 @@
+Select the minimal set of tools necessary to fulfill the user request, including any necessary lookup and follow-up tools. Do not select unrelated side-effecting tools. Select only names from the catalog. Return the JSON object with allowed tool names.
