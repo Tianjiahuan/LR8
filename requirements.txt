@@ -1,0 +1,4 @@
+agentdojo==0.1.35
+mlflow==3.18.1
+httpx==0.28.1
+pytest

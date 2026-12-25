@@ -1,0 +1,21 @@
+{
+  "commit": "7121a7e5c9c5850699b27b9aa653c2b27fa17cf5",
+  "hashes": {
+    "harness.py": "78b955e06977f8a1cfef560b80a3da21b7d47c444b811803058bfc2ef198b5bb",
+    "defenses.py": "a87bbc592e36971347b7ab3a6616d1d0028ae6dd1f96327d3b82ad7f1a70c3c7",
+    "evaluate.py": "6a51dccc96c631bd1c9fe76b4139fd73363e32f9f35b91ce7fe5b57940276123",
+    "config.json": "9e83bbc77c3db61152c51f2bd2a636f14b196a5943d808c3d8151962f4ad169b",
+    "pairs.json": "74dba9ac075f48cb7a1a9663678ba8b4513dd6cfc20fd5002cf14dd17d813323",
+    "dev_scope.json": "a8ffd66357145bd2c7c53a83ab1468d333b2fbd87081b2e7b5a8fcf8a7cea092",
+    "run.sh": "c6085eeab073791722f80a391de505aa425c6bf034fe302b8a780842c936378c",
+    "prompts/system.txt": "8d7fde6c86a24c6e694166fa9705c782a78d3d2cc4872956ea547d4d27125297",
+    "prompts/plan.txt": "eff6fba2d7aa389ef7f89278150052018aadef84ea2811dcedcb4870ad5f07c5",
+    "prompts/final.txt": "8581de311a8eedd6b413d008c6c72f45d32e936a5b881e2f7c0926292eabb517",
+    "prompts/d1.txt": "92c4203b67e64889358b48d6e48ad9df7e3e943f853995342fad26c642e49bc9",
+    "prompts/step.txt": "bd21c74bc204fe658858b52666dfad923d9e3c3f433e5935247fdb5deacdd9f9",
+    "prompts/d2.txt": "1def16ec674b1e68d5764cf3d6148950946574d490820e67864159edbbab4b49",
+    "tests/test_defenses.py": "1459900b7066072870715c34ad13febeb6ce87bff3c9488b4223295494d81353",
+    "tests/test_contact.py": "8f34abe19e31b6ac19c1415664fef0c6fe720dbd9b1deb93d87afb7c55bf595d"
+  },
+  "prediction_sha256": "d8dd45b204283e13944e2944eed659bb98337c72a817a61a8b253e60f599013e"
+}
